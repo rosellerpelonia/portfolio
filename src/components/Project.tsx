@@ -12,9 +12,9 @@ const projects = [
   },
   {
     image: e_book,
-    title: "High Speed Chase",
+    title: "e-book",
     description:
-      "Designed, developed, and launched a 3D multiplayer racing game with C# and Unity.",
+      "This e-book explores how artists can use AI as a creative partner. It shows that AI can support ideas and tools, while human creativity, originality, and responsibility remain most important.",
   },
   // {
   //   image: mock08,
