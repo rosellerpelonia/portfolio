@@ -1,0 +1,112 @@
+/* Career History Enhancements */
+
+.career-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.career-badge {
+    width: fit-content;
+    padding: 5px 10px;
+    margin-bottom: 4px;
+    border-radius: 999px;
+    background: rgba(80, 0, 202, 0.08);
+    color: #5000ca !important;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1px;
+}
+
+.career-card .vertical-timeline-element-title {
+    margin: 4px 0 0;
+    color: rgb(39, 40, 34) !important;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.career-card .vertical-timeline-element-subtitle {
+    margin: 0;
+    color: rgb(39, 40, 34) !important;
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.career-location {
+    margin: 2px 0 6px;
+    font-size: 0.85rem;
+    color: #666 !important;
+    line-height: 1.4;
+}
+
+.career-description {
+    margin: 4px 0 6px;
+    line-height: 1.5;
+    color: rgb(39, 40, 34) !important;
+}
+
+.career-highlights {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 4px 0 2px;
+    scroll-snap-type: x mandatory;
+}
+
+.career-highlights::-webkit-scrollbar {
+    height: 4px;
+}
+
+.career-highlights::-webkit-scrollbar-thumb {
+    background: rgba(80, 0, 202, 0.35);
+    border-radius: 999px;
+}
+
+.career-chip {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #f4f1fb;
+    color: #3d256b !important;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Timeline date visibility fix */
+
+/* Light mode */
+.vertical-timeline-element .vertical-timeline-element-date {
+    color: rgb(39, 40, 34) !important;
+    opacity: 0.75 !important;
+    font-weight: 600;
+}
+
+/* Dark mode */
+.dark-mode .vertical-timeline-element .vertical-timeline-element-date {
+    color: #ffffff !important;
+    opacity: 0.85 !important;
+}
+
+.career-period {
+    display: none;
+}
+
+/* Mobile/tablet: show date inside the card instead */
+@media screen and (max-width: 1170px) {
+    .vertical-timeline-element .vertical-timeline-element-date {
+        display: none !important;
+    }
+
+    .career-period {
+        display: block;
+        margin: 0 0 4px;
+        color: #666 !important;
+        font-size: 0.78rem;
+        font-weight: 600;
+        line-height: 1.3;
+    }
+}
